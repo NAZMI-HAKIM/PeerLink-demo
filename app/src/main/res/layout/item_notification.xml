@@ -1,0 +1,75 @@
+
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardNotification"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:layout_marginBottom="5dp"
+    app:cardCornerRadius="17dp"
+    app:cardElevation="2dp"
+    app:cardUseCompatPadding="false"
+    app:cardBackgroundColor="#F0EDFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="15dp">
+
+        <!-- Notification Icon -->
+        <ImageView
+            android:id="@+id/ivNotifIcon"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/notif_icon_bg"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:src="@android:drawable/ic_popup_reminder"
+            android:contentDescription="Notification icon"
+            app:tint="#5325E8" />
+
+        <!-- Notification Message -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="13dp">
+
+            <TextView
+                android:id="@+id/tvNotifMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Your study group request has been accepted!"
+                android:textColor="#35206F"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:maxLines="3"
+                android:ellipsize="end" />
+
+            <TextView
+                android:id="@+id/tvNotifTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:text="2 mins ago"
+                android:textColor="#8276A5"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <!-- Unread Indicator -->
+        <TextView
+            android:id="@+id/tvUnreadDot"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/notif_dot"
+            android:text="" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

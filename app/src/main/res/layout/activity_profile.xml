@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F5FF"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Back Button -->
+    <Button
+        android:id="@+id/btnBackProfile"
+        android:layout_width="wrap_content"
+        android:layout_height="38dp"
+        android:backgroundTint="#E9E2FF"
+        android:text="← Back"
+        android:textAllCaps="false"
+        android:textColor="#5325E8"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:cornerRadius="18dp" />
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="My Profile"
+        android:textColor="#252039"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="Manage your student information"
+        android:textColor="#777777"
+        android:textSize="13sp" />
+
+    <!-- Profile Avatar Card + Take Photo Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#FFFFFF"
+        android:elevation="2dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <ImageView
+            android:id="@+id/ivProfilePhoto"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="#E9E2FF"
+            android:contentDescription="Profile photo"
+            android:padding="10dp"
+            android:scaleType="centerCrop"
+            android:src="@android:drawable/ic_menu_myplaces"
+            app:tint="#5325E8" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Student Profile"
+                android:textColor="#252039"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Your learning identity on PEERLINK"
+                android:textColor="#888888"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnTakePhoto"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:backgroundTint="#EFEAFF"
+            android:text="📷 Photo"
+            android:textAllCaps="false"
+            android:textColor="#5325E8"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            app:cornerRadius="14dp" />
+    </LinearLayout>
+
+    <!-- Personal Information -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="6dp"
+        android:text="Personal Information"
+        android:textColor="#252039"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etProfileName"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Full Name"
+        android:paddingHorizontal="12dp"
+        android:singleLine="true"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/etProfileCourse"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Course / Programme"
+        android:paddingHorizontal="12dp"
+        android:singleLine="true"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/etProfileSemester"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Current Semester"
+        android:paddingHorizontal="12dp"
+        android:singleLine="true"
+        android:textSize="13sp" />
+
+    <!-- About Me -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="4dp"
+        android:text="About Me"
+        android:textColor="#252039"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etProfileBio"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:drawable/edit_text"
+        android:gravity="top"
+        android:hint="Tell other students about yourself..."
+        android:inputType="textMultiLine"
+        android:padding="12dp"
+        android:textSize="13sp" />
+
+    <!-- Study Interests -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp"
+        android:text="Study Interests"
+        android:textColor="#252039"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etProfileInterests"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="e.g. Programming, UI/UX, Database"
+        android:paddingHorizontal="12dp"
+        android:singleLine="true"
+        android:textSize="13sp" />
+
+    <!-- Save Button -->
+    <Button
+        android:id="@+id/btnSaveProfile"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#5325E8"
+        android:text="Save Profile"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp" />
+
+</LinearLayout>
